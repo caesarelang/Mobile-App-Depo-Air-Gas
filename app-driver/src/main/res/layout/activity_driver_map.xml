@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Map Fragment -->
+    <fragment
+        android:id="@+id/map_fragment"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Driver Info Panel -->
+    <LinearLayout
+        android:id="@+id/driverInfoPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:orientation="vertical"
+        android:elevation="8dp"
+        android:padding="12dp">
+
+        <!-- Driver Information -->
+        <TextView
+            android:id="@+id/tvDriverInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Driver: Loading..."
+            android:textSize="16sp"
+            android:background="@color/white"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:padding="12dp"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone"
+            android:drawablePadding="8dp" />
+
+        <!-- Top Control Panel -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Driver Status Toggle -->
+            <ToggleButton
+                android:id="@+id/toggleDriverStatus"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:textOn="ONLINE"
+                android:textOff="OFFLINE"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:background="@drawable/toggle_button_selector"
+                android:textColor="@color/white"
+                android:layout_marginEnd="12dp" />
+
+            <!-- Logout Button -->
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="LOGOUT"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:background="@drawable/logout_button_background"
+                android:textColor="@color/white"
+                android:paddingHorizontal="20dp"
+                android:minWidth="0dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Bottom Control Panel -->
+    <LinearLayout
+        android:id="@+id/bottomControlPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bottom_panel_background"
+        android:elevation="8dp">
+
+        <!-- Order Complete Button (Hidden by default) -->
+        <Button
+            android:id="@+id/btnCompleteOrder"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="PESANAN SELESAI"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="@drawable/complete_order_button_background"
+            android:textColor="@color/white"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"
+            android:drawableStart="@drawable/ic_check_circle"
+            android:drawablePadding="8dp"
+            android:gravity="center" />
+
+        <!-- Orders List Button -->
+        <Button
+            android:id="@+id/btnOrders"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="DAFTAR ORDER"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="@drawable/orders_button_background"
+            android:textColor="@color/white"
+            android:drawableStart="@drawable/ic_list"
+            android:drawablePadding="8dp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+</RelativeLayout>

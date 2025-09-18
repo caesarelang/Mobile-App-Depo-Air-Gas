@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Depo Air &amp; Gas</string>
+    <string name="belum_punya_akun_daftar">Belum punya akun? Daftar</string>
+    <string name="select_address">Pilih alamat</string>
+</resources>

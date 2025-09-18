@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Driver</string>
+    <string name="filter_by_status">Filter by status</string>
+    <string-array name="order_status_filter">
+        <item>All</item>
+        <item>Pending</item>
+        <item>Processing</item>
+        <item>Delivering</item>
+        <item>Completed</item>
+        <item>Cancelled</item>
+    </string-array>
+</resources>
